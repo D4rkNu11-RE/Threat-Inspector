@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Threat Scan Result</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="matrix"></canvas>
+
+<div class="container">
+<header>
+<div class="logo">ThreatInspector</div>
+<div class="title">
+<h1>Phishing & Spam Detection Tool</h1>
+<p>Blue Team Edition - Threat Intelligence Scanner</p>
+</div>
+</header>
+
+<h2 class="result-title">Scan Results and Threat Assessment</h2>
+
+<div class="result-grid">
+<div class="result-card">
+<h3 class="clean-status" id="resultLabel">CLEAN</h3>
+<div class="score-circle" id="scoreCircle">
+<span id="resultScore">0%</span>
+</div>
+<p class="score-text" id="scoreCaption">Threat Score</p>
+<p class="result-summary" id="resultSummary">Run a scan from the dashboard to populate this page.</p>
+</div>
+
+<div class="result-card">
+<h3>Reason for Detection</h3>
+<p class="result-target" id="resultSource">Source: Not available</p>
+<p class="result-target" id="resultTarget">Target: Not available</p>
+<ul class="result-list" id="resultReasons">
+<li>No scan result has been loaded yet.</li>
+</ul>
+<button class="download-btn" type="button" id="downloadReportButton">Download Report</button>
+</div>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

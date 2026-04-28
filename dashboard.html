@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phishing & Spam Detection Tool</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="matrix"></canvas>
+
+<div class="container">
+<header>
+<div class="logo">ThreatInspector</div>
+<div class="title">
+<h1>Phishing & Spam Detection Tool</h1>
+<p>Blue Team Edition - Threat Intelligence Scanner</p>
+</div>
+</header>
+
+<nav class="nav-tabs">
+<button class="tab active" type="button" data-section="url" id="urlTab">URL / Domain / IP Analysis</button>
+<button class="tab" type="button" data-section="email" id="fileTab">File Analysis</button>
+</nav>
+
+<div id="url-section" class="section active">
+<h2>URL, Domain, and IP Threat Scanner</h2>
+<input type="text" id="targetInput" placeholder="Enter suspicious URL, domain, or IP address" autocomplete="off">
+<button class="action-btn" type="button" id="scanTargetButton">Scan URL, Domain, or IP</button>
+<p class="powered">Powered by VirusTotal for URL, domain, and IP checks</p>
+<p id="urlMessage" class="form-message" aria-live="polite"></p>
+</div>
+
+<div id="email-section" class="section">
+<h2>Uploaded File Analysis</h2>
+<div class="upload-box">
+<label class="upload-label" for="fileUpload">
+Upload Email or Document
+<span>.txt .pdf .eml</span>
+</label>
+<input type="file" id="fileUpload" accept=".txt,.pdf,.eml">
+</div>
+<button class="action-btn" type="button" id="scanFileButton">Start Analysis</button>
+<p id="fileMessage" class="form-message" aria-live="polite"></p>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
